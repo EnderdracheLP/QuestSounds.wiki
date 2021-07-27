@@ -1,7 +1,7 @@
 ## How to install QuestSounds
 
 1. Download the [latest version](github.com/EnderdracheLP/QuestSounds/releases/latest/download/QuestSounds.qmod) or the version for your desired Beat Saber version from [releases](https://github.com/EnderdracheLP/QuestSounds/releases).
-2. Open the BMBF WebInterface, drag and drop the qmod into the BMBF Upload page and **Sync to BeatSaber**, you should hopefully see a success message appear.
+2. Open the BMBF Web Interface, drag and drop the qmod into the BMBF Upload page and **Sync to BeatSaber**, you should hopefully see a success message appear.
 3. **(Optional)** If you have a SoundPack you can drag and drop that in to BMBF now as well and sync afterwards you can already go and check your sounds out in BeatSaber, if not follow the next steps. (Skip to step 6 afterwards).
 4. (Important) When installing QuestSounds for the first time _(especially after major releases)_ you'll have to start the game up once, so QuestSounds can generate the correct folders for you. <br>
 _If you've installed a SoundPack it should have generated whatever folders it needs for you._
